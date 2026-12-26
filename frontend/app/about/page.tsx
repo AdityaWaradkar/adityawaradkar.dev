@@ -95,7 +95,7 @@ export default function About() {
               </div>
               <div>
                 <span className="text-xs text-brown-light block mb-1">Status</span>
-                <span className="text-brown-deep font-medium">Open to opportunities</span>
+                <span className="text-brown-deep font-medium">Associate Software Engineer at Pibythree</span>
               </div>
               <div>
                 <span className="text-xs text-brown-light block mb-1">Reading</span>
